@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Best ENT Doctor in Brooklyn, NY. Top Otolaryngologist offering Hearing Loss Therapy, Hearing Loss Evaluation, and Breathing Difficulty treatment. Call 646-693-2279.">
+<title>Best ENT Doctor | Top Otolaryngologist in Brooklyn, NY</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Georgia', serif; background: #f9f9f9; color: #222; line-height: 1.8; font-size: 16px; }
+  a { color: #0000EE; text-decoration: underline; }
+  a:hover { color: #0033cc; }
+
+  /* HEADER */
+  header { background: #fff; border-bottom: 2px solid #003580; position: sticky; top: 0; z-index: 999; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .header-inner { max-width: 1100px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+  .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .logo-icon { width: 52px; height: 52px; background: #003580; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 22px; font-weight: bold; flex-shrink: 0; }
+  .logo-text { font-size: 1.2rem; font-weight: bold; color: #003580; text-decoration: none; line-height: 1.3; }
+  .logo-text span { display: block; font-size: 0.75rem; color: #555; font-weight: normal; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px; }
+  nav a { color: #003580; text-decoration: none; font-size: 0.9rem; font-weight: 600; padding: 6px 12px; border-radius: 4px; transition: background 0.2s; }
+  nav a:hover { background: #e8f0fe; text-decoration: none; }
+
+  /* HERO */
+  .hero { background: linear-gradient(135deg, #003580 0%, #0057b8 100%); color: #fff; padding: 70px 20px; text-align: center; }
+  .hero h1 { font-size: 2.4rem; margin-bottom: 16px; line-height: 1.3; }
+  .hero p { font-size: 1.15rem; max-width: 700px; margin: 0 auto 28px; opacity: 0.92; }
+  .btn { display: inline-block; background: #fff; color: #003580; font-weight: bold; padding: 14px 32px; border-radius: 6px; text-decoration: none; font-size: 1rem; margin: 6px; transition: transform 0.2s, box-shadow 0.2s; }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,0.2); text-decoration: none; color: #003580; }
+  .btn-outline { background: transparent; border: 2px solid #fff; color: #fff; }
+  .btn-outline:hover { background: #fff; color: #003580; }
+
+  /* SECTIONS */
+  section { padding: 60px 20px; }
+  .container { max-width: 1000px; margin: 0 auto; }
+  h2 { font-size: 1.9rem; color: #003580; margin-bottom: 18px; border-left: 5px solid #0057b8; padding-left: 14px; }
+  h3 { font-size: 1.25rem; color: #003580; margin: 20px 0 8px; }
+  p { margin-bottom: 16px; }
+
+  /* ABOUT */
+  .about { background: #fff; }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+  .about-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 20px; }
+  .stat-box { background: #e8f0fe; border-radius: 8px; padding: 18px; text-align: center; }
+  .stat-box strong { display: block; font-size: 1.8rem; color: #003580; }
+  .stat-box span { font-size: 0.85rem; color: #444; }
+
+  /* SERVICES */
+  .services { background: #f0f4ff; }
+  .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 30px; }
+  .service-card { background: #fff; border-radius: 10px; padding: 28px 24px; border-top: 4px solid #0057b8; box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
+  .service-card .icon { font-size: 2rem; margin-bottom: 12px; }
+  .service-card h3 { margin-top: 0; }
+  .service-card ul { padding-left: 18px; margin-top: 10px; }
+  .service-card ul li { margin-bottom: 6px; color: #444; }
+
+  /* WHY US */
+  .why { background: #fff; }
+  .why-list { list-style: none; padding: 0; margin-top: 20px; }
+  .why-list li { padding: 14px 16px; border-left: 4px solid #0057b8; margin-bottom: 14px; background: #f9fbff; border-radius: 0 6px 6px 0; }
+  .why-list li strong { color: #003580; }
+
+  /* MAP */
+  .location { background: #f0f4ff; }
+  .map-wrap { margin-top: 24px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 14px rgba(0,0,0,0.1); }
+  .map-wrap iframe { display: block; width: 100%; height: 400px; border: 0; }
+  .location-info { margin-top: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+  .loc-item { background: #fff; border-radius: 8px; padding: 16px 20px; box-shadow: 0 1px 6px rgba(0,0,0,0.07); }
+  .loc-item strong { color: #003580; display: block; margin-bottom: 4px; }
+
+  /* BLOG EMBED */
+  .blog { background: #fff; }
+  .blog iframe { border-radius: 10px; box-shadow: 0 2px 14px rgba(0,0,0,0.08); margin-top: 24px; }
+
+  /* CTA */
+  .cta { background: linear-gradient(135deg, #003580, #0057b8); color: #fff; text-align: center; }
+  .cta h2 { color: #fff; border-left-color: #fff; }
+  .cta p { font-size: 1.1rem; margin-bottom: 28px; opacity: 0.93; }
+  .cta .btn { margin: 8px; }
+
+  /* FOOTER */
+  footer { background: #111; color: #ccc; padding: 40px 20px 20px; }
+  .footer-inner { max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; margin-bottom: 30px; }
+  .footer-col h4 { color: #fff; margin-bottom: 14px; font-size: 1rem; }
+  .footer-col p, .footer-col a { color: #aaa; font-size: 0.9rem; text-decoration: none; display: block; margin-bottom: 6px; }
+  .footer-col a:hover { color: #fff; }
+  .social-icons { display: flex; gap: 12px; margin-top: 8px; }
+  .social-icons a { display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; background: #333; border-radius: 50%; color: #fff; font-size: 1rem; text-decoration: none; transition: background 0.2s; }
+  .social-icons a:hover { background: #0057b8; }
+  .footer-bottom { border-top: 1px solid #333; padding-top: 16px; text-align: center; font-size: 0.82rem; color: #666; }
+
+  @media(max-width: 700px) {
+    .hero h1 { font-size: 1.7rem; }
+    .about-grid { grid-template-columns: 1fr; }
+    .about-stats { grid-template-columns: 1fr 1fr; }
+    nav a { font-size: 0.8rem; padding: 5px 8px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <a href="#" class="logo">
+      <div class="logo-icon">ENT</div>
+      <div class="logo-text">Best ENT Doctor
+        <span>New York ENT Institute — Brooklyn, NY</span>
+      </div>
+    </a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#location">Location</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Brooklyn's Best ENT Doctor —<br>Trusted Otolaryngologist Near You</h1>
+  <p>You deserve expert care for your ears, nose, and throat. At New York ENT Institute, our top otolaryngologist delivers precise diagnosis and compassionate treatment — right here in Brooklyn, NY.</p>
+  <a href="tel:6466932279" class="btn">📞 Call 646-693-2279</a>
+  <a href="https://www.newyorkentinstitute.com" target="_blank" rel="noopener" class="btn btn-outline">Book Online</a>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div>
+        <h2>Your ENT Specialist in Brooklyn</h2>
+        <p>When you're dealing with breathing difficulties, hearing loss, or chronic ear, nose, and throat conditions, you need more than a general doctor — you need a <strong>best otolaryngologist</strong> who specializes in exactly what you're facing.</p>
+        <p>At <a href="https://www.newyorkentinstitute.com" target="_blank" rel="noopener">New York ENT Institute</a>, our board-certified ENT specialist brings years of focused expertise to every patient visit. We combine advanced diagnostic technology with a patient-first approach so you leave with real answers and a clear path to feeling better.</p>
+        <p>Whether you're a first-time visitor or a long-time patient, you'll experience the same level of professional, luxury-level care every single time.</p>
+      </div>
+      <div>
+        <div class="about-stats">
+          <div class="stat-box"><strong>★ 5.0</strong><span>Patient Rating</span></div>
+          <div class="stat-box"><strong>1000+</strong><span>Patients Treated</span></div>
+          <div class="stat-box"><strong>Board</strong><span>Certified ENT Doctor</span></div>
+          <div class="stat-box"><strong>Brooklyn</strong><span>Conveniently Located</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="container">
+    <h2>Our Core ENT Services</h2>
+    <p>As your dedicated ENT doctor, we provide comprehensive care across a wide range of ear, nose, and throat conditions. Here's what you can expect when you visit our Brooklyn clinic:</p>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="icon">🌬️</div>
+        <h3>Breathing Difficulties</h3>
+        <p>Struggling to breathe freely? You're not alone — and you don't have to live with it. Our ENT specialist identifies the root cause of your breathing problems and builds a targeted treatment plan for you.</p>
+        <ul>
+          <li>Deviated septum evaluation & correction</li>
+          <li>Nasal polyp diagnosis & removal</li>
+          <li>Chronic sinusitis treatment</li>
+          <li>Allergy-related nasal obstruction</li>
+          <li>Sleep apnea-related airway issues</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <div class="icon">👂</div>
+        <h3>Hearing Loss Evaluation</h3>
+        <p>Your hearing connects you to the world around you. If you notice sounds becoming muffled or distant, our top otolaryngologist performs a thorough hearing loss evaluation to pinpoint the problem fast.</p>
+        <ul>
+          <li>Comprehensive audiological testing</li>
+          <li>Tympanometry & otoscopy</li>
+          <li>Conductive vs. sensorineural hearing loss assessment</li>
+          <li>Ear infection diagnosis</li>
+          <li>Age-related hearing decline screening</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <div class="icon">🔊</div>
+        <h3>Hearing Loss Therapy</h3>
+        <p>After your evaluation, we don't just hand you a report — we create a customized hearing loss therapy plan designed specifically for your lifestyle and degree of hearing impairment.</p>
+        <ul>
+          <li>Hearing aid fitting & management</li>
+          <li>Auditory rehabilitation guidance</li>
+          <li>Earwax (cerumen) removal</li>
+          <li>Tinnitus management strategies</li>
+          <li>Follow-up monitoring & adjustments</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why" id="why">
+  <div class="container">
+    <h2>Why Brooklyn Patients Choose Our ENT Clinic</h2>
+    <p>There are many ENT doctors in New York — so why do patients consistently come back to us and refer their families and friends? Here's what makes our otolaryngology clinic stand out:</p>
+    <ul class="why-list">
+      <li><strong>Board-Certified Expertise:</strong> Our ENT specialist holds the highest level of training in otolaryngology, so you receive care grounded in the latest clinical evidence.</li>
+      <li><strong>Same-Day & Next-Day Appointments:</strong> We respect your time. You won't wait weeks to be seen — we keep slots open so you can get help when you need it.</li>
+      <li><strong>State-of-the-Art Diagnostic Tools:</strong> Our Brooklyn clinic uses advanced imaging and audiological equipment to deliver accurate diagnoses the first time.</li>
+      <li><strong>Personalized Treatment Plans:</strong> Your body and lifestyle are unique. We build treatment plans around you — not a generic protocol.</li>
+      <li><strong>Warm, Attentive Care:</strong> From the moment you walk in, you'll notice the difference. Our staff treats every patient with kindness, patience, and full attention.</li>
+      <li><strong>Convenient Brooklyn Location:</strong> Located at 202 Quentin Rd #1010g, Brooklyn, NY 11223 — easily accessible by public transit and with parking nearby.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="location" id="location">
+  <div class="container">
+    <h2>Visit Our Brooklyn ENT Clinic</h2>
+    <p>Our otolaryngology clinic is conveniently located in the heart of Brooklyn, serving patients from all surrounding neighborhoods including Sheepshead Bay, Flatbush, Bensonhurst, and beyond.</p>
+    <div class="location-info">
+      <div class="loc-item"><strong>📍 Address</strong>202 Quentin Rd #1010g<br>Brooklyn, NY 11223</div>
+      <div class="loc-item"><strong>📞 Phone</strong><a href="tel:6466932279">646-693-2279</a></div>
+      <div class="loc-item"><strong>🌐 Website</strong><a href="https://www.newyorkentinstitute.com" target="_blank" rel="noopener">newyorkentinstitute.com</a></div>
+      <div class="loc-item"><strong>🕐 Hours</strong>Mon–Fri: 9am – 6pm<br>Sat: By Appointment</div>
+    </div>
+    <div class="map-wrap">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3029.1!2d-73.9706!3d40.5985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c244b2e3f5e4a9%3A0x0!2s202+Quentin+Rd+%231010g%2C+Brooklyn%2C+NY+11223!5e0!3m2!1sen!2sus!4v1"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Best ENT Doctor Brooklyn Location">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG EMBED -->
+<section class="blog" id="blog">
+  <div class="container">
+    <h2>ENT Health Tips & Latest News</h2>
+    <p>Stay informed with the latest articles and updates from our otolaryngology experts. We share practical tips on ear care, breathing health, hearing protection, and more.</p>
+    <iframe src="https://bestenttt56.blogspot.com/" width="100%" height="600" frameborder="0" title="Best ENT Doctor Blog" style="border-radius:10px; box-shadow: 0 2px 14px rgba(0,0,0,0.08); margin-top:24px; display:block;"></iframe>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="contact">
+  <div class="container">
+    <h2>Ready to Breathe Better, Hear Clearly, and Feel Like Yourself Again?</h2>
+    <p>Don't wait for symptoms to get worse. Call our Brooklyn ENT clinic today or book your appointment online. Our top otolaryngologist is ready to help you take the first step toward real relief.</p>
+    <a href="tel:6466932279" class="btn">📞 Call 646-693-2279</a>
+    <a href="https://www.newyorkentinstitute.com" target="_blank" rel="noopener" class="btn btn-outline">🌐 Book Online</a>
+    <p style="margin-top:28px; font-size:0.95rem; opacity:0.85;">202 Quentin Rd #1010g, Brooklyn, NY 11223 &nbsp;|&nbsp; <a href="https://www.newyorkentinstitute.com" style="color:#fff;" target="_blank" rel="noopener">www.newyorkentinstitute.com</a></p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-col">
+      <h4>Best ENT Doctor</h4>
+      <p>New York ENT Institute — Brooklyn's trusted otolaryngologist for hearing loss, breathing difficulties, and all ENT needs.</p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/BestENTDoctor/" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook">f</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a href="#services">Breathing Difficulties</a>
+      <a href="#services">Hearing Loss Evaluation</a>
+      <a href="#services">Hearing Loss Therapy</a>
+      <a href="#services">ENT Consultations</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p>202 Quentin Rd #1010g<br>Brooklyn, NY 11223</p>
+      <a href="tel:6466932279">646-693-2279</a>
+      <a href="https://www.newyorkentinstitute.com" target="_blank" rel="noopener">newyorkentinstitute.com</a>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="#about">About Us</a>
+      <a href="#why">Why Choose Us</a>
+      <a href="#location">Our Location</a>
+      <a href="#blog">Blog</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 Best ENT Doctor | New York ENT Institute | All Rights Reserved | <a href="https://www.newyorkentinstitute.com" target="_blank" rel="noopener" style="color:#666;">newyorkentinstitute.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
